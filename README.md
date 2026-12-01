@@ -38,6 +38,9 @@ Backtracking/
 SlidingWindow/
 TwoPointers/
 Miscellaneous/
+Java -
+JSP/
+Servlet/
 ```
 
 > New topics and problems will be added regularly.
