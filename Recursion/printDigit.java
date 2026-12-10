@@ -1,7 +1,7 @@
 public class printDigit {
 
     // Recursive method to print each digit of a number on a new line
-    static void printDigit(int num) {
+    static void printDigit(int num) { 
 
         // Base case:
         // When the number becomes 0, stop the recursion.
