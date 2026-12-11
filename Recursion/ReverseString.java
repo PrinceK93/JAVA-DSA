@@ -1,4 +1,4 @@
-public class ReverseString {
+ public class ReverseString {
     static String reverse(String str){
         if(str.length()==0){
             return "";
