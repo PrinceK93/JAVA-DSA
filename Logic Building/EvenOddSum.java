@@ -3,7 +3,7 @@ public class EvenOddSum {
         
         int num = 1234; 
         int position = 0;
-        int evenSum = 0;
+        int evenSum = 0; 
         int oddSum = 0;
           
         while (num!=0) {
