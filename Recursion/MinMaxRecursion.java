@@ -1,7 +1,7 @@
 public class MinMaxRecursion {
 
     static void minMax(int[] arr, int index, int min, int max) {
-
+ 
         if (index == arr.length) {
             System.out.println("Minimum = " + min);
             System.out.println("Maximum = " + max);
