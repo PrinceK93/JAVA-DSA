@@ -1,4 +1,4 @@
-public class ReplaceElement {
+ public class ReplaceElement {
     public static void main(String[] args) {
 
         String str = "prince";
